@@ -1,0 +1,37 @@
+.h2_Novidades {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 5vh;
+    margin: 5vh;
+}
+
+.banner_novidades {
+    width: 95vw;
+    margin: 4vh;
+    margin-top: 1vh;
+}
+
+
+
+@media (max-width: 1000px) {
+    .h2_Novidades {
+        margin-top: 2vh;
+        font-size: 1.5vh;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .banner_novidades {
+        width: 100vw;
+        margin: 1.3vh;
+        margin-top: 1vh;
+        
+    }
+}
+
+
+

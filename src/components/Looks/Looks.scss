@@ -1,0 +1,47 @@
+.h2_Looks {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 5vh;
+    margin: 5vh;
+}
+
+.div_imgs_cardlooks {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.imgs_cardlooks {
+    width: 22vw;
+    margin: 1.5vh;
+}
+
+
+@media (max-width: 1000px) {
+    .h2_Looks {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 1.5vh;
+    }
+
+    .div_imgs_cardlooks {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .imgs_cardlooks {
+        width: 40vw;
+        margin: 1vh;
+    }
+}
+
+
+
+
+

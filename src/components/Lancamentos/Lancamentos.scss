@@ -1,0 +1,185 @@
+.h2_aproveite_lancamentos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 5vh;
+    margin: 5vh;
+    margin-bottom: 3.5vh;
+}
+
+.section_lancamentos {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row; 
+}
+
+.provador {
+    width: 20vw;
+    margin: 5vh;   
+    height: 40vh;
+}
+
+.div_lancamentos {
+    width: 30vw;
+    height: 40vh;
+    box-shadow:  0px 4px 3px rgba(140, 137, 137, 0.5);;
+    display: flex;
+    flex-direction: column;
+    padding: 2vh;
+}
+
+.estrelas {
+    width: 5vw;
+}
+
+.h3_matte {
+    font-size: 2.5vh;    
+}
+
+.p_cores_dis {
+    font-size: 1.7vh;
+    margin-top: 1.5vh;
+}
+
+
+.div_botoes {
+    margin-top: 2vh;
+    margin-bottom: 2vh; 
+}
+
+.div_lancamento_button_vermelho {
+    background-color: #B42B3C;
+    border-color: #90909000;
+    padding: 3.5vh;
+    border-radius: 100%;
+    margin: 0.7vh;
+}
+        
+.div_lancamento_button_azul{
+    background-color: #906276;
+    border-color: #90909000;
+    padding: 3.5vh;
+    border-radius: 100%;
+    margin: 0.7vh;
+}
+
+.div_lancamento_button_base{
+    background-color: #db9877;
+    border-color: #90909000;
+    padding: 3.5vh;
+    border-radius: 100%;
+    margin: 0.7vh;
+}
+        
+.div_lancamento_button_marrom{
+    background-color: #48312E;
+    border-color: #90909000;
+    padding: 3.5vh;
+    border-radius: 100%;
+    margin: 0.7vh;
+}
+
+.h4_descricao {
+    margin: 0.5vh;
+    font-size: 2vh;
+}
+
+.p_descricao {
+    padding: 1vh;
+    padding-top: 0;
+    font-size: 1.5vh;
+}
+
+
+
+@media (max-width: 1000px) {
+    .h2_aproveite_lancamentos {
+        font-size: 1.5vh;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 2vh;
+    }
+
+
+    .section_lancamentos {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+
+        .provador {
+            width: 40vw;
+            margin-bottom: 1vh;
+        }
+
+        .div_lancamentos {
+            width: 85vw;
+            box-shadow:  0px 4px 3px rgba(140, 137, 137, 0.5);;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .estrelas {
+            width: 25vw;
+        }
+
+        .h3_matte {
+            margin: 0.5vh;
+        }
+
+        .p_cores_dis {
+            font-size: 0.9vh;
+        }
+
+        .div_lancamento_button_vermelho {
+            background-color: #B42B3C;
+            border-color: #90909000;
+            padding: 1.3vh;
+            border-radius: 100%;
+            margin: 0.7vh;
+        }
+        
+        .div_lancamento_button_azul{
+            background-color: #906276;
+            border-color: #90909000;
+            padding: 1.3vh;
+            border-radius: 100%;
+            margin: 0.7vh;
+        }
+
+        .div_lancamento_button_base{
+            background-color: #db9877;
+            border-color: #90909000;
+            padding: 1.3vh;
+            border-radius: 100%;
+            margin: 0.7vh;
+        }
+        
+        .div_lancamento_button_marrom{
+            background-color: #48312E;
+            border-color: #90909000;
+            padding: 1.3vh;
+            border-radius: 100%;
+            margin: 0.7vh;
+        }
+        
+        .h4_descricao {
+            margin: 0.5vh;
+        }
+
+        .p_descricao {
+            padding: 1vh;
+            padding-top: 0;
+            font-size: 1.03vh;
+        }
+    }
+}
+
+
+

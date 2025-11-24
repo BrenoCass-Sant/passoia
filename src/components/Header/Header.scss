@@ -1,0 +1,51 @@
+
+.header_passoia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 16vh;
+    
+    .header_img {
+        margin: 4vh;
+        width: 12vw;
+    }
+
+    .header_nav_ul {
+        display: flex;
+        margin-right: 5vh;
+    }
+
+    .header_nav_li {
+        margin: 2vh;
+        margin-top: 3vh;
+        list-style: none;
+        font-size: 2.3vh;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+}
+
+@media (max-width: 1000px) {
+        .header_passoia {
+        display: flex;
+        align-items: center;
+        //justify-content: space-between;
+        
+        .header_img {
+            width: 30vw;
+            margin: 1vh;
+            margin-bottom: 0vh;
+        }
+        
+        .header_nav_ul {
+            display: flex;
+            width:20vw;
+            margin: 2vh;
+            margin-bottom: 0vh;
+        }
+
+        .header_nav_li {
+            list-style: none;
+            margin: 1vh;
+        }
+    }
+}
